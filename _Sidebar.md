@@ -10,7 +10,7 @@
 
 [Registering a Delegate Name](https://github.com/rrbest/arkguide/wiki/Registering-a-Delegate-Name)
 
-[Voting for a Delegate]
+[Voting for a Delegate](https://github.com/rrbest/arkguide/wiki/Voting-For-a-Delegate)
 
 
 #### Delegates
