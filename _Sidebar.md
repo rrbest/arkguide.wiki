@@ -4,7 +4,7 @@
 
 #### Wallet
 
-[Setting up the Desktop Wallet]()
+[Setting up the Desktop Wallet](https://github.com/rrbest/arkguide/wiki/Setting-up-the-Desktop-Wallet)
 
 [Generating an Address]()
 
