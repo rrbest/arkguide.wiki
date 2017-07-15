@@ -17,7 +17,7 @@
 
 [What are Delegates?](https://github.com/rrbest/arkguide/wiki/What-are-Delegates%3F)
 
-[List of Active Delegates]
+[List of Active Delegates](https://github.com/rrbest/arkguide/wiki/List-of-Delegates)
 
 [List of Public Profit Pools]
 
