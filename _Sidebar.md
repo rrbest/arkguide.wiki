@@ -8,7 +8,7 @@
 
 [Generating an Address]()
 
-[Registering a Delegate Name]()
+[Registering a Delegate Name](https://github.com/rrbest/arkguide/wiki/Registering-a-Delegate-Name)
 
 [Voting for a Delegate]()
 
