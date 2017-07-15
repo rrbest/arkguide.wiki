@@ -1,1 +1,0 @@
-The very first step to participating in the Ark Ecosystem may be to acquire Ark. You can do this one several exchanges, with [Bittrex](https://bittrex.com/) being the most recommended. An in depth tutorial on how to do that is on the [Bittrex](https://bittrex.com/) article.
