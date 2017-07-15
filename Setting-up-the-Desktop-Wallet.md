@@ -1,0 +1,1 @@
+[See official guide here](https://blog.ark.io/how-to-install-reinstall-ark-desktop-wallet-testnet-89c905ff6db8)
