@@ -23,7 +23,7 @@
 
 [List of Community Development Delegates](https://github.com/rrbest/arkguide/wiki/List-of-Community-Development-Delegates)
 
-[Recommended Delegates for Beginners]
+[Recommended Delegates for Beginners](https://github.com/rrbest/arkguide/wiki/List-of-Community-Development-Delegates)
 
 
 #### Tools & Resources
