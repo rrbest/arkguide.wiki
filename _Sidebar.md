@@ -15,7 +15,7 @@
 
 #### Delegates
 
-[What are Delegates?]
+[What are Delegates?](https://github.com/rrbest/arkguide/wiki/What-are-Delegates%3F)
 
 [List of Active Delegates]
 
