@@ -6,7 +6,7 @@
 
 [Setting up the Desktop Wallet](https://github.com/rrbest/arkguide/wiki/Setting-up-the-Desktop-Wallet)
 
-[Generating an Address]()
+[Generating an Address](https://github.com/rrbest/arkguide/wiki/Generating-an-Address)
 
 [Registering a Delegate Name](https://github.com/rrbest/arkguide/wiki/Registering-a-Delegate-Name)
 
