@@ -19,7 +19,7 @@
 
 [List of Active Delegates](https://github.com/rrbest/arkguide/wiki/List-of-Delegates)
 
-[List of Public Profit Pools]
+[List of Public Profit Pools](https://github.com/rrbest/arkguide/wiki/List-of-Public-Profit-Pools)
 
 [List of Community Development Delegates]
 
