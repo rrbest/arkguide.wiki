@@ -1,6 +1,6 @@
 #### Exchanges
 
-[Bittrex]()
+[Bittrex](https://github.com/rrbest/arkguide/wiki/Bittrex)
 
 #### Wallet
 
