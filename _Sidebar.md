@@ -1,9 +1,10 @@
-### Exchanges
+#### Exchanges
 
-### Wallet
 
-### Delegates
+#### Wallet
 
-### Tools & Resources
+#### Delegates
 
-### FAQ
+#### Tools & Resources
+
+#### FAQ
