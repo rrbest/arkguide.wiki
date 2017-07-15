@@ -10,34 +10,33 @@
 
 [Registering a Delegate Name](https://github.com/rrbest/arkguide/wiki/Registering-a-Delegate-Name)
 
-[Voting for a Delegate]()
+[Voting for a Delegate]
 
 
 #### Delegates
 
-[What are Delegates?]()
+[What are Delegates?]
 
-[List of Active Delegates]()
+[List of Active Delegates]
 
-[List of Public Profit Pools]()
+[List of Public Profit Pools]
 
-[List of Community Development Delegates]()
+[List of Community Development Delegates]
 
-[Recommended Delegates for Beginners]()
+[Recommended Delegates for Beginners]
 
 
 #### Tools & Resources
-[Ark Github]()
+[Ark Github]
 
-[Ark Slack]()
+[Ark Slack]
 
-[Ark Explorer]()
+[Ark Explorer]
 
-[Ark Forum]()
+[Ark Forum]
 
-[Profit Calculator]()
+[Profit Calculator]
 
-[Vote Report]()
-
+[Vote Report]
 
 #### FAQ
