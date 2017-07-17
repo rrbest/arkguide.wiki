@@ -30,6 +30,7 @@
 |hagie|@hagie|Private|||
 |heliohash|@heliohash|Public|80% Profit Sharing||
 |jamiec79|@jamiec79|Public + Community|60% Profit Sharing, 15% ACF|[link](https://forum.ark.io/topic/146/jamiec79-profit-share-community-investment-proposal-bring-ark-to-the-world)|
+|jarunik|@jarunik|Public|60% Profit Sharing|[link](https://forum.ark.io/topic/251/)|
 |jimbob||Private|||
 |jiraffes||Private|||
 |kiashaan|@kiashaan|Public|70% Profit Sharing|[link](https://forum.ark.io/topic/199/delegate-proposal-kiashaan-24-7-node-support-now-70-profit-sharing-pool-automatic-payments)|
