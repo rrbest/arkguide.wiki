@@ -37,6 +37,6 @@
 
 [Profit Calculator]
 
-[Vote Report](https://arknode.net/VoteReport.txt)
+[Vote Report](https://www.arknode.net/VoteReport.txt)
 
 #### FAQ
