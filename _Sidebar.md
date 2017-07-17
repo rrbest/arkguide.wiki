@@ -27,16 +27,16 @@
 
 
 #### Tools & Resources
-[Ark Github]
+[Ark Github](https://github.com/ArkEcosystem)
 
-[Ark Slack]
+[Ark Slack](https://arkecosystem.slack.com/)
 
-[Ark Explorer]
+[Ark Explorer](https://explorer.ark.io)
 
-[Ark Forum]
+[Ark Forum](https://forum.ark.io/)
 
 [Profit Calculator]
 
-[Vote Report]
+[Vote Report](arknode.net/VoteReport.txt)
 
 #### FAQ
