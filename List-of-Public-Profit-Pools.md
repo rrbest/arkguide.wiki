@@ -13,6 +13,7 @@
 |ghostfaceuk|@ghostfaceuk|Public + Community|55% Profit Sharing, 15% ACF|[link](https://forum.ark.io/topic/149/ghostfaceuk-delegate-proposal-proposal-to-forge-a-sharing-node-to-help-those-with-low-ark-to-grow)|
 |heliohash|@heliohash|Public|80% Profit Sharing||
 |jamiec79|@jamiec79|Public + Community|60% Profit Sharing, 15% ACF|[link](https://forum.ark.io/topic/146/jamiec79-profit-share-community-investment-proposal-bring-ark-to-the-world)|
+|jarunik|@jarunik|Public|60% Profit Sharing|[link](https://forum.ark.io/topic/251/)|
 |kiashaan|@kiashaan|Public|70% Profit Sharing|[link](https://forum.ark.io/topic/199/delegate-proposal-kiashaan-24-7-node-support-now-70-profit-sharing-pool-automatic-payments)|
 |ravelou|@ravelou|Public|70% Profit Sharing, 15% ACF|[link](https://forum.ark.io/topic/241/ravelou-delegate-70-profit-sharing-already-forging)|
 |seatrips|@seatrips|Public|90% Profit Sharing|[link](https://forum.ark.io/topic/180/delegate-proposal-seatrips-arkpool-explorer-snapshot-stability)|
