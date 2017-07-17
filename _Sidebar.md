@@ -35,7 +35,7 @@
 
 [Ark Forum](https://forum.ark.io/)
 
-[Profit Calculator]
+[Profit Calculator](https://docs.google.com/spreadsheets/d/1FGo3FkC3uSWXGHatPQyny2brMWjAIJsHFCR-Lhkl_m0/edit?usp=sharing)
 
 [Vote Report](https://www.arknode.net/VoteReport.txt)
 
