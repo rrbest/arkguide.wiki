@@ -16,5 +16,6 @@
 |jarunik|@jarunik|Public|60% Profit Sharing|[link](https://forum.ark.io/topic/251/)|
 |kiashaan|@kiashaan|Public|70% Profit Sharing|[link](https://forum.ark.io/topic/199/delegate-proposal-kiashaan-24-7-node-support-now-70-profit-sharing-pool-automatic-payments)|
 |ravelou|@ravelou|Public|70% Profit Sharing, 15% ACF|[link](https://forum.ark.io/topic/241/ravelou-delegate-70-profit-sharing-already-forging)|
+|ryano|@ryano|Public|20% Profit Share, 777K excluded|[link](https://forum.ark.io/topic/360/ryano-20-profit-sharing-5-development-community-support-777k-excluded-votes-estimated-daily-payout-3-8-ark-10k-vote)
 |seatrips|@seatrips|Public|90% Profit Sharing|[link](https://forum.ark.io/topic/180/delegate-proposal-seatrips-arkpool-explorer-snapshot-stability)|
 |wes|@wes|Public + Project|80% Profit Sharing, 20% Messaging Platform|[link](https://forum.ark.io/topic/165/wes-80-profit-sharing-pool-20-fund-project-x-secure-anonymous-quantum-safe-messaging-platform)|
